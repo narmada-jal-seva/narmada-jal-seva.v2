@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://narmada-jal-seva.github.io/sitemap.xml
